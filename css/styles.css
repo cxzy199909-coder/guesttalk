@@ -530,7 +530,7 @@ a.session-row:hover .row-arrow, a.session-row:focus-visible .row-arrow { backgro
 .sort-card.is-correct { background: var(--ok-bg); }
 .sort-card.is-wrong { background: var(--no-bg); }
 .sort-buckets { display: grid; gap: 10px; margin-top: 16px; }
-@media (min-width: 600px) { .sort-buckets { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 600px) { .sort-buckets { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); } }
 .sort-bucket {
   display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 56px; padding: 10px 14px;
   border-radius: var(--r-md); border: 1.5px solid var(--line); background: #fff; cursor: pointer;

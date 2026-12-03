@@ -208,6 +208,102 @@ export const sessions = [
       },
     ],
   },
+  /* ───────────────────────── #3 LinkedIn ───────────────────────── */
+  {
+    id: 'linkedin-connect-influence',
+    tabLabel: 'LinkedIn',
+    date: 'Fri 13 Nov 2026',
+    courseSession: 'Session 5',
+    title: 'Connect & Influence Through LinkedIn',
+    subtitle: 'Audience strategy, brand strategy in the age of AI search, and ad formats',
+    speaker: {
+      name: 'Cindy Leong',
+      initials: 'CL',
+      role: 'Head of Scaled Agency Growth, APAC · LinkedIn Marketing Solutions',
+      shortBio:
+        'Leads scaled agency growth across APAC for LinkedIn Marketing Solutions. Showed how B2B buyers really decide, and how brands get found and cited by AI search through LinkedIn.',
+      bio:
+        'Cindy Leong is Head of Scaled Agency Growth, APAC at LinkedIn Marketing Solutions, where she works with agencies across the region on how brands build audiences and campaigns on LinkedIn. Her session walked through the LinkedIn ecosystem, how to design an audience strategy for complex B2B buying groups, how to build a brand that AI search engines trust, and the ad formats that bring it all to life.',
+      tags: ['B2B marketing', 'Audience targeting', 'Buying groups', 'AI search visibility', 'Thought Leader Ads'],
+    },
+    recap: [
+      'LinkedIn has grown from “the job site” to “the feed” to a full ecosystem of 1.3B+ members, with 427M+ in APAC and 5.5M in Singapore. Its first-party data (company, job, skills and seniority) makes targeting unusually precise.',
+      'Cindy’s core message: B2B buying is slow, group-driven and decided early. Journeys average 10.1 months, 92% of buyers purchase from their “Day One” list, and indecision, not competitors, kills most deals. Then came the twist: buyers now research through AI, and LinkedIn is the #2 most cited domain in AI search. Brands that publish expert, structured, fresh content on LinkedIn, and amplify it with paid formats like Thought Leader Ads, get found, cited and chosen.',
+    ],
+    takeaways: [
+      { title: 'From job site to ecosystem', text: 'LinkedIn moved from jobs (pre-2017) to the feed (pre-2022) to an ecosystem of creators, video, live and thought leadership, built on verified identities and first-party professional data.' },
+      { title: 'Indecision is enemy #1', text: 'Fear of messing up beats fear of missing out. 40–60% of B2B deals are lost to indecision rather than competition, and 40% stall because the buying group can’t agree.' },
+      { title: 'Sell buyability, reach the whole group', text: '3 of the top 5 decision drivers are about group dynamics, like “I could defend this decision”. Vendors known by the whole buying group are 20x more likely to be bought than those known only by experts.' },
+      { title: 'Buyers are digital natives', text: '72% of B2B buyers are Millennials or Gen Z, and 93% of them dislike traditional buying cycles. They expect ungated content, video and AI transparency.' },
+      { title: 'If AI can’t find you, it can’t recommend you', text: '83% of AI-assisted searches end without a click. Long-form LinkedIn articles earn 6.5x more AI citations than posts. Aim for 800–1,200-word articles, post 2–3x a week and use clear headings, lists and hard data.' },
+      { title: 'Paid powers the loop', text: 'Paid amplification doesn’t buy citations, it drives engagement that gets content indexed and recommended. Boost strong organic posts, run Thought Leader Ads for executives and amplify video and articles.' },
+    ],
+    highlights: [
+      { value: '1.3B+', label: 'members worldwide, with 5.5M in Singapore' },
+      { value: '10.1', label: 'months: the average B2B buying journey' },
+      { value: '83%', label: 'of AI-assisted searches end without a single click' },
+      { value: '#2', label: 'most cited domain across major AI search platforms' },
+    ],
+    quote: {
+      text: 'LLMs shape what buyers see first. LinkedIn shapes what LLMs trust.',
+      by: 'Cindy Leong, LinkedIn Marketing Solutions',
+    },
+    games: [
+      {
+        id: 'target-the-buyer',
+        type: 'sort',
+        title: 'Target the Buyer',
+        blurb: 'LinkedIn’s first-party data powers its targeting. Which group does each option belong to?',
+        cardLabel: 'Which targeting group?',
+        buckets: [
+          { id: 'company', label: 'Company', emoji: '🏢' },
+          { id: 'job', label: 'Job', emoji: '💼' },
+          { id: 'member', label: 'Member', emoji: '🙂' },
+          { id: 'matched', label: 'Matched & predictive', emoji: '🎯' },
+        ],
+        items: [
+          { text: 'Company Industry', bucket: 'company', explain: 'Company targeting: name, industry, size and location.' },
+          { text: 'Company Size', bucket: 'company', explain: 'Reach firms by headcount, from startups to enterprises.' },
+          { text: 'Job Seniority', bucket: 'job', explain: 'Job targeting: title, function, seniority and years of experience.' },
+          { text: 'Years of Experience', bucket: 'job', explain: 'Another job-based lever, useful for reaching mid-career buyers.' },
+          { text: 'Member Skills & Interests', bucket: 'member', explain: 'Member targeting: skills, interests, groups, age and gender.' },
+          { text: 'Member Groups', bucket: 'member', explain: 'Reach people through the LinkedIn Groups they belong to.' },
+          { text: 'Retargeting', bucket: 'matched', explain: 'Re-engage people who already interacted with your ads or page.' },
+          { text: 'Predictive Audiences', bucket: 'matched', explain: 'LinkedIn models new audiences similar to your best data.' },
+        ],
+      },
+      {
+        id: 'ad-format-match',
+        type: 'match',
+        title: 'Ad Format Match',
+        blurb: 'Match each LinkedIn ad format to what it does.',
+        pairs: [
+          { term: 'Thought Leader Ads', def: 'Boost posts written by your employees or executives so their personal voice reaches a wider paid audience.' },
+          { term: 'Conversation Ads', def: 'A choose-your-own-path chat in LinkedIn Messaging, with several buttons the member can pick from.' },
+          { term: 'Message Ads', def: 'A single direct message in the member’s inbox with one clear call to action.' },
+          { term: 'Event Ads', def: 'Promote a LinkedIn Event or Live so professionals register and show up.' },
+          { term: 'Carousel Ads', def: 'A swipeable series of cards that tells a story or shows several products in one ad.' },
+          { term: 'Connected TV Ads', def: 'Video ads that reach LinkedIn audiences on the big screen, beyond the feed.' },
+        ],
+      },
+      {
+        id: 'b2b-and-ai-search',
+        type: 'quiz',
+        title: 'B2B & AI Search',
+        blurb: 'Buying groups, zero-click search and how to get cited by AI.',
+        questions: [
+          { q: 'How long is the average B2B buying journey?', options: ['About 2 weeks', 'About 3 months', 'About 10 months', 'About 3 years'], answer: 2, explain: '10.1 months on average, with 6 people in an SMB buying group and 20+ in an enterprise.' },
+          { q: 'What share of B2B buyers end up buying from their “Day One” list?', options: ['12%', '45%', '68%', '92%'], answer: 3, explain: '92%. If you’re not known before the search starts, you’re rarely bought.' },
+          { q: 'What loses the most B2B deals?', options: ['Cheaper competitors', 'Indecision inside the buying group', 'Bad ad creative', 'Slow websites'], answer: 1, explain: '40–60% of deals are lost to indecision, rather than competition. Fear of messing up beats fear of missing out.' },
+          { q: 'What does “sell buyability, not capability” mean?', options: ['List more product features', 'Cut your price', 'Help the group feel safe and able to defend the decision', 'Only talk to the CEO'], answer: 2, explain: '3 of the top 5 decision drivers are about group dynamics, not price or features.' },
+          { q: 'A vendor known by the whole buying group vs. only by experts is how much more likely to be bought?', options: ['2x', '5x', '20x', 'No difference'], answer: 2, explain: '20x more likely. Being known by experts alone is not enough.' },
+          { q: 'What share of AI-assisted searches end without a single click?', options: ['13%', '38%', '61%', '83%'], answer: 3, explain: '83%. AI gives answers, so being cited inside the answer is the new visibility.' },
+          { q: 'Which LinkedIn content earns 6.5x more AI citations than standard posts?', options: ['Long-form articles', 'Memes', 'Job posts', 'Profile photos'], answer: 0, explain: 'Long-form articles. Target 800–1,200 words for articles and 200–300 for posts.' },
+          { q: 'Do you need 10K+ followers to be cited by AI?', options: ['Yes, only big creators get cited', 'No, 35% of citations came from members with under 10K followers', 'Only Company Pages get cited', 'Only paid ads get cited'], answer: 1, explain: 'Relevance, clarity and expertise matter more than reach alone.' },
+        ],
+      },
+    ],
+  },
 ];
 
 /** Guests named in the syllabus whose sessions are still to come. */

@@ -1,6 +1,6 @@
 /**
  * SORT — deal one card at a time; send it to the right bucket.
- * Config: { buckets: [{ id, label, emoji }], items: [{ text, bucket, explain }] }
+ * Config: { buckets: [{ id, label, emoji }], items: [{ text, bucket, explain }], cardLabel? }
  */
 import { esc, shuffle } from '../lib/dom.js';
 import { renderResult, progressBar } from './shared.js';
@@ -20,7 +20,7 @@ export function mount(root, game, { onFinish }) {
     root.innerHTML = `
       ${progressBar(i, deck.length, `Card ${i + 1} of ${deck.length}`, `Score ${score}`)}
       <div class="sort-card" tabindex="-1">
-        <span class="sort-card-label">Who does this?</span>
+        <span class="sort-card-label">${esc(game.cardLabel || 'Who does this?')}</span>
         <p>${esc(card.text)}</p>
       </div>
       <div class="sort-buckets" role="group" aria-label="Choose a team">
