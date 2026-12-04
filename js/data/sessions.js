@@ -304,13 +304,108 @@ export const sessions = [
       },
     ],
   },
+  /* ───────────────────────── #4 Cape.io ───────────────────────── */
+  {
+    id: 'cape-2026-2027',
+    tabLabel: 'Cape.io',
+    date: 'Fri 27 Nov 2026',
+    courseSession: 'Session 7',
+    title: 'What We’re Seeing in 2026, and What’s Coming in 2027',
+    subtitle: 'Career moves in Asia, and scaling creative with automation',
+    speaker: {
+      name: 'Vitaliy Nechaev',
+      initials: 'VN',
+      role: 'Head of ASEAN · Cape.io',
+      shortBio:
+        'Leads Cape.io across ASEAN. Mixed honest career advice for young marketers in Asia with a look at how automation lets one great idea scale across every channel.',
+      bio:
+        'Vitaliy Nechaev is Head of ASEAN at Cape.io, a unified marketing platform for planning, creating, personalising and publishing ad creative at scale. He told his career story through a “time machine”, from Microsoft and Xerox to VR and 360° work for clients such as Mediacorp and ZEISS, and turned it into practical lessons on moving fast, choosing your market and building a network. He closed with an invitation: send him a one-slide ASEAN go-to-market vision for a Cape.io internship in 2027.',
+      tags: ['Careers in Asia', 'Networking', 'Creative automation', 'Feed-based creative', 'Go-to-market'],
+    },
+    recap: [
+      'The first half was a “time machine” of Vitaliy’s own career. Market rules reset roughly every 10 years, moving between roles is how salaries grow (“5 years = 5 jobs = 5x salary”), and when you’re young, Asia is where the momentum is. He was candid about the numbers too: staying in Singapore means clearing salary benchmarks, and a new business can take a year from first contact to cash in the bank.',
+      'The second half showed Cape.io, one platform to plan a campaign, build interactive templates, hyper-personalise offers, publish to Meta, TikTok, Google and X, then A/B test and improve. Feed-powered creative pulls in live product, pricing and location data, so ads stay current at scale. His point: great ideas need scale to succeed, and automation frees teams to focus on the idea.',
+    ],
+    takeaways: [
+      { title: 'The rules reset every 10 years', text: 'Markets, channels and tools change roughly once a decade. Expect it, keep learning, and move with the new rules instead of defending the old ones.' },
+      { title: 'Move to grow', text: '“5 years = 5 jobs = 5x salary.” Early in your career, new roles, companies and markets compound your skills and your pay.' },
+      { title: 'Know the Singapore numbers', text: 'For a 25-year-old in professional services, the Employment Pass salary benchmarks shown ranged from S$7,010 to S$11,014 a month. Plan your path with real figures.' },
+      { title: 'Business runs on long cycles', text: 'First contact in June 2027 → a US$100K purchase order in January 2028 → invoice in March → cash in June 2028. Budget for a year from hello to payment.' },
+      { title: 'Go where competition is thin', text: 'Pick markets and niches where the crowd isn’t yet. And invest in people: your network is the only asset that follows you from job to job.' },
+      { title: 'Great ideas need scale', text: 'Automating ad production cut manual work by 70% and lifted ad performance by 30%, because teams spent more time on strategy, design and messaging.' },
+    ],
+    highlights: [
+      { value: '5x', label: 'salary growth from 5 jobs in 5 years' },
+      { value: '12', label: 'months from first contact to cash in a new business' },
+      { value: '-70%', label: 'manual work in ad production through automation' },
+      { value: '+30%', label: 'ad performance from stronger creative focus' },
+    ],
+    quote: {
+      text: 'Your network is the only asset that follows you from job to job.',
+      by: 'Vitaliy Nechaev, Cape.io',
+    },
+    games: [
+      {
+        id: 'campaign-flow',
+        type: 'sequence',
+        title: 'Campaign Flow',
+        blurb: 'Put the steps of a campaign in Cape.io’s unified platform in order.',
+        items: [
+          'Plan your campaign and key visual',
+          'Create interactive templates in the Creative Command Centre',
+          'Hyper-personalise the offer: geo, pricing, available seats',
+          'Publish to Meta, TikTok, Google and X from one place',
+          'Monitor impressions, clicks and CTR, then A/B test and improve',
+        ],
+      },
+      {
+        id: 'creative-versioning',
+        type: 'sort',
+        title: 'Creative Versioning',
+        blurb: 'Feed-based creation lets one ad become many. Which kind of version is each change?',
+        cardLabel: 'Which kind of version?',
+        buckets: [
+          { id: 'offer', label: 'Tailor the offer', emoji: '🏷️' },
+          { id: 'product', label: 'Refresh product details', emoji: '📦' },
+          { id: 'theme', label: 'Adapt brand theme', emoji: '🎨' },
+          { id: 'local', label: 'Localise for a market', emoji: '🌏' },
+        ],
+        items: [
+          { text: 'Change the campaign deadline to drive urgency', bucket: 'offer', explain: 'Deadlines, sublines and campaign dates tailor the offer.' },
+          { text: 'Update the legal disclaimer', bucket: 'offer', explain: 'Disclaimers are part of tailoring the offer.' },
+          { text: 'Swap in live pricing', bucket: 'product', explain: 'Product names, live prices and imagery keep inventory accurate.' },
+          { text: 'Show the right product image for what’s in stock', bucket: 'product', explain: 'Refreshing product details means every ad shows the right inventory.' },
+          { text: 'Switch the background colour for a seasonal campaign', bucket: 'theme', explain: 'Colours, logos and visual themes adapt to seasons or sub-brands.' },
+          { text: 'Use a sub-brand’s logo', bucket: 'theme', explain: 'Logos and themes match each sub-brand.' },
+          { text: 'Translate the headline into Bahasa Indonesia', bucket: 'local', explain: 'Languages and local promotions make global campaigns feel local.' },
+          { text: 'Add the nearest franchise store’s details', bucket: 'local', explain: 'Store and franchise details localise the ad.' },
+        ],
+      },
+      {
+        id: 'career-time-machine',
+        type: 'quiz',
+        title: 'Career Time Machine',
+        blurb: 'Career lessons from Asia, plus how Cape.io scales creative.',
+        questions: [
+          { q: 'How often did Vitaliy say the market rules change?', options: ['Every year', 'Every 10 years', 'Every 50 years', 'Never'], answer: 1, explain: 'New market rules roughly every 10 years, so keep adapting.' },
+          { q: 'Finish the formula: “5 years = 5 jobs = …”', options: ['5 promotions', '5 burnouts', '5x salary', '5 countries'], answer: 2, explain: 'Moving between roles early compounds your pay and skills.' },
+          { q: 'For a 25-year-old in professional services, what monthly salary range did the Singapore benchmark slide show?', options: ['S$3,000–4,500', 'S$7,010–11,014', 'S$15,000–20,000', 'There is no benchmark'], answer: 1, explain: 'S$7,010 to S$11,014 a month, depending on how many points you aim for.' },
+          { q: 'First contact with a client in June 2027. When did the cash arrive?', options: ['July 2027', 'October 2027', 'January 2028', 'June 2028'], answer: 3, explain: 'PO in January, invoice in March, +US$100K in June 2028: about a year.' },
+          { q: 'Where should you go, according to Vitaliy?', options: ['Where the crowd already is', 'Where competition is thin', 'Wherever pays most today', 'Only to your home market'], answer: 1, explain: 'Thin competition means more room to stand out and grow.' },
+          { q: 'What is “the only asset that follows you from job to job”?', options: ['Your job title', 'Your laptop', 'Your network', 'Your degree'], answer: 2, explain: 'Coffee meetings, dinners and flights add up. Never eat alone.' },
+          { q: 'By how much did automation reduce manual work in ad production?', options: ['10%', '30%', '50%', '70%'], answer: 3, explain: '-70% manual work, alongside +30% ad performance from stronger creative focus.' },
+          { q: 'What does “feed-powered creative” do?', options: ['Posts to your news feed', 'Connects live product, pricing and location data so ads update automatically', 'Buys followers', 'Writes captions only'], answer: 1, explain: 'Creative stays current as data changes, across products, markets and formats.' },
+        ],
+      },
+    ],
+  },
 ];
 
 /** Guests named in the syllabus whose sessions are still to come. */
 export const upcoming = [
   { name: 'M+C Saatchi Performance', topic: 'Agency talk on campaign optimisation', when: 'Date TBC' },
   { name: 'Media Publishers', topic: 'Industry insights on publishing & platforms', when: 'Date TBC' },
-  { name: 'CPXI · Mujo AI · Cape.io', topic: 'Expert talk on AI for content & campaigns', when: 'Date TBC' },
+  { name: 'CPXI · Mujo AI', topic: 'Expert talk on AI for content & campaigns', when: 'Date TBC' },
 ];
 
 export const getSession = (id) => sessions.find((s) => s.id === id);
