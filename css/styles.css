@@ -781,3 +781,33 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 .game-block .btn-primary { box-shadow: 0 5px 0 #2b3f53; }
 .game-block .btn-primary:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #2b3f53; }
 .game-block .g-ring { background: conic-gradient(var(--sun-shadow) var(--deg), #fff1c9 0); }
+
+/* ==========================================================================
+   Session detail pages pick up their row's tint from the home page
+   (page background stays white; only the boxes change colour)
+   ========================================================================== */
+.session-page.tone-0 { --tone-bg: #e4edf5; --tone-soft: #f1f6fa; --tone-line: #cfdbe5; --tone-ink: #3f5a75; --tone-mark: rgba(63, 90, 117, .22); }
+.session-page.tone-1 { --tone-bg: #e5efe8; --tone-soft: #f2f7f3; --tone-line: #cbdcd1; --tone-ink: #4d6b5b; --tone-mark: rgba(77, 107, 91, .24); }
+.session-page.tone-2 { --tone-bg: #f3ebe1; --tone-soft: #f9f5ef; --tone-line: #e3d5c3; --tone-ink: #7a6046; --tone-mark: rgba(122, 96, 70, .22); }
+.session-page.tone-3 { --tone-bg: #ece7f3; --tone-soft: #f6f3f9; --tone-line: #d9d0e6; --tone-ink: #5d5479; --tone-mark: rgba(93, 84, 121, .22); }
+.session-page.tone-4 { --tone-bg: #f4e7e5; --tone-soft: #faf3f2; --tone-line: #e5cfcb; --tone-ink: #7d4f48; --tone-mark: rgba(125, 79, 72, .22); }
+
+.session-page[class*="tone-"] .speaker-card { background: var(--tone-bg); }
+.session-page[class*="tone-"] .speaker-card .eyebrow,
+.session-page[class*="tone-"] .speaker-role,
+.session-page[class*="tone-"] .speaker-members { color: var(--tone-ink); }
+.session-page[class*="tone-"] .avatar { color: var(--tone-ink); }
+.session-page[class*="tone-"] .tag-list li { color: var(--tone-ink); }
+
+.session-page[class*="tone-"] .block-icon { background: var(--tone-bg); color: var(--tone-ink); }
+.session-page[class*="tone-"] .takeaways li { background: linear-gradient(160deg, var(--tone-bg) 0%, var(--tone-soft) 70%); border-color: var(--tone-line); }
+.session-page[class*="tone-"] .tk-num { background: var(--tone-ink); }
+.session-page[class*="tone-"] .tk-mark { background-image: linear-gradient(transparent 58%, var(--tone-mark) 58%, var(--tone-mark) 92%, transparent 92%); }
+.session-page[class*="tone-"] .highlights li { background: var(--tone-soft); box-shadow: inset 0 0 0 1px var(--tone-line); }
+.session-page[class*="tone-"] .highlights strong { color: var(--tone-ink); }
+.session-page[class*="tone-"] .quote { border-left-color: var(--tone-ink); }
+.session-page[class*="tone-"] .quote blockquote { color: var(--tone-ink); }
+.session-page[class*="tone-"] .quote blockquote::before,
+.session-page[class*="tone-"] .quote blockquote::after { color: var(--tone-ink); opacity: .6; }
+.session-page[class*="tone-"] .pager-link { background: var(--tone-soft); }
+.session-page[class*="tone-"] .pager-link:hover { background: var(--grey-row); }

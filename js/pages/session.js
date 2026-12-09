@@ -17,7 +17,7 @@ export function renderSession(app, { id }) {
   const next = sessions[index + 1];
 
   app.innerHTML = `
-    <article class="container session-page">
+    <article class="container session-page tone-${index % 5}">
       <header class="session-head" data-reveal>
         <a class="back-link" href="#/sessions">← All sessions</a>
         <h1>${esc(session.title)}</h1>
