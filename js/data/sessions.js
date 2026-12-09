@@ -33,13 +33,21 @@ export const people = {
   lecturer: {
     name: 'Madina Kalyayeva',
     initials: 'MK',
-    photo: null,
+    photo: 'images/speakers/madina-kalyayeva.jpg',
     role: 'Lecturer, Digital Platforms Test Drive · ESSEC Business School Asia-Pacific',
     bio: 'An award-winning marketing and communications professional with over 15 years of international experience across advertising, PR, publishing, luxury, hospitality and aviation, built across the UK, the Middle East and Singapore. Madina is Managing Director and Partner of Tilt Creative Agency, sits on the board of RSVP PR & Lifestyle Communication Agency, and has been recognised as one of Asia’s Top 100 Business Leaders and one of Singapore Business Review’s Top 10 Hottest Ad Executives and Marketers Under 40. She joined ESSEC as a lecturer in 2024 and is an ESSEC Executive MBA graduate.',
     tags: ['15+ years in marketing', 'UK · Middle East · Singapore', 'Effie Award winning agency', 'IAS Upstart of the Year'],
     link: null,
   },
-  creator: null,
+  creator: {
+    name: 'Chenxi (Celeste) Wang',
+    initials: 'CW',
+    photo: 'images/speakers/celeste-wang.jpg',
+    role: 'MSc Marketing Management & Digital (MMD) · ESSEC Business School Asia-Pacific',
+    bio: 'Celeste is an MMD student at ESSEC Business School in Singapore, with a marketing background from Jiangsu University and a passion for turning consumer insights and data into marketing decisions. Her work spans consumer research and analytics (from large-scale surveys to text mining with Python, NLP and SPSS), agency work, platform user operations and a brand project for a century-old craft brand that won three national-level competition awards. She built GuestTalk to turn every guest session into something classmates can revisit, replay and actually remember.',
+    tags: ['Marketing strategy', 'Consumer insights', 'Business analytics', 'Python · SPSS', 'Mandarin · English'],
+    link: null,
+  },
 };
 
 export const sessions = [
