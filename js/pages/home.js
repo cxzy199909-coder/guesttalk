@@ -78,12 +78,32 @@ export function renderHome(app) {
     <section class="container section">
       <div class="section-head" data-reveal><div><p class="eyebrow">How it works</p><h2>Three minutes per session</h2></div></div>
       <ol class="steps">
-        <li data-reveal style="--i:0"><span class="step-num">1</span><h3>Pick a tab</h3><p>Each guest session has its own tab at the top of the page.</p></li>
-        <li data-reveal style="--i:1"><span class="step-num">2</span><h3>Skim the recap</h3><p>Key takeaways, highlights and one line worth remembering.</p></li>
-        <li data-reveal style="--i:2"><span class="step-num">3</span><h3>Play the rounds</h3><p>Order steps, match terms, sort cards or take a quiz. Your best scores are saved in this browser.</p></li>
+        <li class="flip-card" data-reveal data-flip style="--i:0" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="step-num">1</span><h3>Pick a tab</h3><p>Each guest session has its own tab at the top of the page.</p></div>
+            <div class="flip-face flip-back" aria-hidden="true"><span class="flip-kicker">Tip 1</span><p>On a phone, swipe the tab bar sideways. Each row on the home page shows how many games you have finished.</p></div>
+          </div>
+        </li>
+        <li class="flip-card" data-reveal data-flip style="--i:1" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="step-num">2</span><h3>Skim the recap</h3><p>Key takeaways, highlights and one line worth remembering.</p></div>
+            <div class="flip-face flip-back" aria-hidden="true"><span class="flip-kicker">Tip 2</span><p>Hover a session row for a closer look at the speaker before you open it.</p></div>
+          </div>
+        </li>
+        <li class="flip-card" data-reveal data-flip style="--i:2" tabindex="0">
+          <div class="flip-inner">
+            <div class="flip-face flip-front"><span class="step-num">3</span><h3>Play the rounds</h3><p>Order steps, match terms, sort cards or take a quiz. Your best scores are saved in this browser.</p></div>
+            <div class="flip-face flip-back" aria-hidden="true"><span class="flip-kicker">Tip 3</span><p>Every answer comes with a short explanation. Go for a perfect run, then try the next round.</p></div>
+          </div>
+        </li>
       </ol>
     </section>`;
 
+  app.querySelectorAll('.flip-card').forEach((card) => {
+    const flip = () => card.classList.toggle('is-flipped');
+    card.addEventListener('click', () => { if (!matchMedia('(any-hover: hover)').matches) flip(); });
+    card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
+  });
   splitWords(app.querySelector('.hero-title'));
   scrollParallax(app.querySelector('.hero-photo img'), 0.18);
   setTimeout(() => app.querySelectorAll('.hero [data-count]').forEach(countUp), 1300);
