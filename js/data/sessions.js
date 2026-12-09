@@ -37,7 +37,8 @@ export const sessions = [
     speaker: {
       name: 'LaunchLab',
       members: ['Yibo Yang', 'Nirvan Anand', 'Rishabh Modi'],
-      role: 'Student builders · ISS LaunchLab',
+      memberPhotos: ['images/speakers/yibo-yang.jpg', null, 'images/speakers/rishabh-modi.jpg'],
+      role: 'Student builders · Singapore American School',
       shortBio:
         'A student team who build real apps with AI. They walked the class through designing, building and shipping a website in a single session, with no coding background needed.',
       bio:
@@ -126,6 +127,7 @@ export const sessions = [
     speaker: {
       name: 'Nick Goh',
       initials: 'NG',
+      photo: 'images/speakers/nick-goh.jpg',
       role: 'CMO, Yellow Pages Singapore · CEO, INSPIRO Consulting',
       shortBio:
         'Marketing strategist and AI practitioner leading Yellow Pages Singapore and YP Academy into an AI-driven training & MarTech ecosystem. Former agency leader at Lowe & Partners and Euro RSCG.',
@@ -219,6 +221,7 @@ export const sessions = [
     speaker: {
       name: 'Cindy Leong',
       initials: 'CL',
+      photo: 'images/speakers/cindy-leong.jpg',
       role: 'Head of Scaled Agency Growth, APAC · LinkedIn Marketing Solutions',
       shortBio:
         'Leads scaled agency growth across APAC for LinkedIn Marketing Solutions. Showed how B2B buyers really decide, and how brands get found and cited by AI search through LinkedIn.',
@@ -315,6 +318,7 @@ export const sessions = [
     speaker: {
       name: 'Vitaliy Nechaev',
       initials: 'VN',
+      photo: 'images/speakers/vitaliy-nechaev.jpg',
       role: 'Head of ASEAN · Cape.io',
       shortBio:
         'Leads Cape.io across ASEAN. Mixed honest career advice for young marketers in Asia with a look at how automation lets one great idea scale across every channel.',

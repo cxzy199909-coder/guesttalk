@@ -7,8 +7,14 @@ import { esc, initials } from '../lib/dom.js';
 function avatar(sp) {
   if (sp.members) {
     return `<div class="avatar-stack" aria-hidden="true">
-      ${sp.members.map((m) => `<span class="avatar avatar-sm">${esc(m[0])}</span>`).join('')}
+      ${sp.members.map((m, i) => sp.memberPhotos?.[i]
+        ? `<span class="avatar avatar-sm avatar-photo"><img src="${esc(sp.memberPhotos[i])}" alt="${esc(m)}" loading="lazy" decoding="async"></span>`
+        : `<span class="avatar avatar-sm">${esc(m[0])}</span>`).join('')}
     </div>`;
+  }
+  if (sp.photo) {
+    return `<span class="avatar avatar-photo"><img src="${esc(sp.photo)}" alt="${esc(sp.name)}" loading="lazy" decoding="async"
+      onerror="this.parentNode.textContent='${esc(sp.initials || initials(sp.name))}';this.parentNode.classList.remove('avatar-photo')"></span>`;
   }
   return `<span class="avatar" aria-hidden="true">${esc(sp.initials || initials(sp.name))}</span>`;
 }

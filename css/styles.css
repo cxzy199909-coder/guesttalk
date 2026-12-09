@@ -635,3 +635,7 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 }
 
 @media (max-width: 480px) { .takeaways p { padding-left: 0; } }
+
+/* Speaker photo inside the round avatar */
+.avatar-photo { overflow: hidden; padding: 0; }
+.avatar-photo img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; display: block; }
