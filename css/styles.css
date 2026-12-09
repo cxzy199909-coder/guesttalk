@@ -692,3 +692,92 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 #app { overflow-x: clip; }
 .step-num { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: var(--blue-hero); color: var(--blue-deep); font-family: var(--font-display); font-weight: 800; }
 .row-front { justify-content: center; }
+
+/* ==========================================================================
+   Game zone: warm butter yellow, playful and inviting
+   ========================================================================== */
+.game-block {
+  --sun: #fff6d6;        /* butter background */
+  --sun-deep: #ffe9a8;   /* highlight */
+  --sun-line: #f0d27a;   /* borders */
+  --sun-ink: #8a6512;    /* warm text accent */
+  --sun-shadow: #e8c661; /* chunky button shadow */
+  position: relative;
+  margin-left: calc(var(--gutter) * -1); margin-right: calc(var(--gutter) * -1);
+  padding: clamp(28px, 5vw, 48px) var(--gutter) clamp(32px, 5vw, 52px);
+  background:
+    radial-gradient(circle at 12% 18%, rgba(255, 255, 255, .9) 0 6px, transparent 7px),
+    radial-gradient(circle at 88% 12%, rgba(240, 210, 122, .55) 0 9px, transparent 10px),
+    radial-gradient(circle at 94% 78%, rgba(127, 155, 182, .35) 0 7px, transparent 8px),
+    radial-gradient(circle at 4% 86%, rgba(240, 210, 122, .5) 0 5px, transparent 6px),
+    var(--sun);
+  border-radius: 40px;
+}
+@media (min-width: 1000px) { .game-block { margin-left: -36px; margin-right: -36px; padding-left: 36px; padding-right: 36px; } }
+.game-eyebrow { display: inline-flex; align-items: center; gap: 8px; color: var(--sun-ink); }
+.game-badge { display: inline-grid; place-items: center; width: 30px; height: 30px; border-radius: 10px; background: #fff; box-shadow: 0 3px 0 var(--sun-shadow); font-size: 1rem; animation: bob 2.6s ease-in-out infinite; }
+.game-wiggle { display: inline-block; animation: wiggle 2.2s ease-in-out infinite; transform-origin: 50% 60%; }
+@keyframes bob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-4px) rotate(4deg); } }
+@keyframes wiggle { 0%, 100% { transform: rotate(0) scale(1); } 20% { transform: rotate(14deg) scale(1.15); } 40% { transform: rotate(-10deg) scale(1); } }
+
+/* Round tabs: chunky pills that press down */
+.game-block .round-tab {
+  background: #fff; border: 2px solid var(--sun-line); border-radius: 18px;
+  box-shadow: 0 4px 0 var(--sun-shadow);
+  transition: transform .25s var(--ease-out), box-shadow .25s var(--ease-out), background-color .25s;
+}
+.game-block .round-tab:hover { transform: translateY(-3px) rotate(-1deg); box-shadow: 0 7px 0 var(--sun-shadow); background: #fffdf5; }
+.game-block .round-tab:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--sun-shadow); }
+.game-block .round-tab.is-active { background: var(--blue-deep); border-color: var(--blue-deep); box-shadow: 0 4px 0 #2b3f53; }
+.game-block .round-tab.is-active .round-num { color: var(--sun-deep); }
+.game-block .round-tab.is-active .round-name { color: #fff; }
+.game-block .round-tab.is-active .round-best { color: rgba(255, 255, 255, .75); }
+.game-block .round-num { color: var(--sun-ink); }
+
+/* The game card: thick rounded border, offset shadow, a little tilt on the header */
+.game-block .game-card {
+  border: 3px solid var(--blue-ink); border-radius: 30px;
+  box-shadow: 8px 8px 0 var(--sun-line);
+  background: #fff;
+}
+.game-block .game-intro {
+  position: relative;
+  background: repeating-linear-gradient(-45deg, #fffaf0 0 14px, #fff4d4 14px 28px);
+  border-bottom: 3px dashed var(--sun-line);
+}
+.game-block .game-intro::after {
+  content: '★'; position: absolute; right: 22px; top: 18px;
+  font-size: 1.6rem; color: var(--sun-shadow); animation: spin 9s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.game-block .type-pill { background: var(--blue-deep); color: #fff; transform: rotate(-3deg); display: inline-block; box-shadow: 0 3px 0 #2b3f53; }
+
+/* Progress bar: stripy and sunny */
+.game-block .g-bar { height: 10px; background: #fff1c9; }
+.game-block .g-bar span { background: repeating-linear-gradient(-45deg, var(--blue-accent) 0 8px, var(--blue-deep) 8px 16px); }
+
+/* Answer buttons: tactile, bouncy */
+.game-block .g-option, .game-block .sort-bucket, .game-block .seq-chip, .game-block .match-item {
+  border: 2px solid #e6dcc4; box-shadow: 0 4px 0 #e6dcc4;
+  transition: transform .2s var(--ease-out), box-shadow .2s var(--ease-out), border-color .2s, background-color .2s;
+}
+.game-block .g-option:hover:not(:disabled), .game-block .sort-bucket:hover:not(:disabled),
+.game-block .seq-chip:hover:not(:disabled), .game-block .match-item:hover:not(:disabled) {
+  border-color: var(--sun-shadow); background: #fffaeb; box-shadow: 0 6px 0 var(--sun-shadow); transform: translateY(-2px);
+}
+.game-block .g-option:active:not(:disabled), .game-block .sort-bucket:active:not(:disabled),
+.game-block .seq-chip:active:not(:disabled), .game-block .match-item:active:not(:disabled) {
+  transform: translateY(3px); box-shadow: 0 1px 0 var(--sun-shadow);
+}
+.game-block .g-key { background: var(--sun-deep); color: var(--sun-ink); }
+.game-block .g-option.is-correct, .game-block .sort-bucket.is-correct { box-shadow: 0 4px 0 #a9cdb8; animation: pop .35s var(--ease-out); }
+.game-block .g-option.is-wrong, .game-block .sort-bucket.is-wrong { box-shadow: 0 4px 0 #e5b8b0; animation: shake .45s; }
+.game-block .match-item.is-picked { border-color: var(--blue-deep); box-shadow: 0 4px 0 var(--blue-deep); background: #fffaeb; }
+.game-block .sort-card { background: var(--sun-deep); border: 2px dashed var(--sun-shadow); }
+.game-block .sort-card p { color: #4a3a12; }
+.game-block .sort-card-label { color: var(--sun-ink); }
+.game-block .seq-slot.is-empty { border-color: var(--sun-line); background: #fffcf2; }
+.game-block .seq-placed { box-shadow: 0 3px 0 var(--blue-line); }
+.game-block .btn-primary { box-shadow: 0 5px 0 #2b3f53; }
+.game-block .btn-primary:active:not(:disabled) { transform: translateY(4px); box-shadow: 0 1px 0 #2b3f53; }
+.game-block .g-ring { background: conic-gradient(var(--sun-shadow) var(--deg), #fff1c9 0); }

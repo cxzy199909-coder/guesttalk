@@ -54,8 +54,8 @@ export function renderSession(app, { id }) {
       <section class="block game-block" id="play" aria-labelledby="play-title">
         <div class="game-head" data-reveal>
           <div>
-            <p class="eyebrow">Learning game</p>
-            <h2 id="play-title">Test what you learned</h2>
+            <p class="eyebrow game-eyebrow"><span class="game-badge" aria-hidden="true">🎮</span>Learning game</p>
+            <h2 id="play-title">Test what you learned <span class="game-wiggle" aria-hidden="true">✨</span></h2>
           </div>
           <div class="round-tabs" role="tablist" aria-label="Game rounds"></div>
         </div>
