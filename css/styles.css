@@ -811,3 +811,7 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 .session-page[class*="tone-"] .quote blockquote::after { color: var(--tone-ink); opacity: .6; }
 .session-page[class*="tone-"] .pager-link { background: var(--tone-soft); }
 .session-page[class*="tone-"] .pager-link:hover { background: var(--grey-row); }
+
+/* Detail pages: hover turns boxes the main pale blue (not grey) */
+.session-page { --grey-row: var(--blue-hero); }
+.session-page[class*="tone-"] .pager-link:hover { background: var(--blue-hero); }
