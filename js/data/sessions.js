@@ -63,7 +63,7 @@ export const sessions = [
       name: 'LaunchLab',
       members: ['Yibo Yang', 'Nirvan Anand', 'Rishabh Modi'],
       memberPhotos: ['images/speakers/yibo-yang.jpg', null, 'images/speakers/rishabh-modi.jpg'],
-      memberLinks: ['https://www.linkedin.com/in/yiboyang8', null, null],
+      memberLinks: ['https://www.linkedin.com/in/yiboyang8', 'https://www.linkedin.com/in/nirvan-anand-597133407', 'https://www.linkedin.com/in/rishabh-modi-2b0b06307'],
       role: 'Student builders · Singapore American School',
       shortBio:
         'A student team who build real apps with AI. They walked the class through designing, building and shipping a website in a single session, with no coding background needed.',
