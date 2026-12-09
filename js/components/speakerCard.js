@@ -27,10 +27,13 @@ export function speakerCard(session, index) {
       <div class="speaker-body">
         <p class="eyebrow">Guest #${index + 1} · ${esc(session.date)} · ${esc(session.courseSession)}</p>
         <h2 class="speaker-name">${esc(sp.name)}</h2>
-        ${sp.members ? `<p class="speaker-members">${esc(sp.members.join(' · '))}</p>` : ''}
+        ${sp.members ? `<p class="speaker-members">${sp.members.map((m, i) => sp.memberLinks?.[i]
+          ? `<a href="${esc(sp.memberLinks[i])}" target="_blank" rel="noopener">${esc(m)} ↗</a>`
+          : esc(m)).join(' · ')}</p>` : ''}
         <p class="speaker-role">${esc(sp.role)}</p>
         <p class="speaker-bio">${esc(sp.bio)}</p>
         <ul class="tag-list">${sp.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
+        ${sp.link ? `<a class="speaker-link" href="${esc(sp.link)}" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">→</span></a>` : ''}
       </div>
     </section>`;
 }

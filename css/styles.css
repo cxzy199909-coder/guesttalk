@@ -826,3 +826,9 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 .person-role { color: var(--blue-deep); font-weight: 600; margin-top: 6px; }
 .person-bio { color: var(--ink-soft); margin-top: 12px; max-width: 70ch; }
 .person-link { display: inline-block; margin-top: 14px; }
+
+/* LinkedIn links on speaker cards */
+.speaker-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; padding: 8px 16px; border-radius: 999px; background: #fff; color: var(--tone-ink, var(--blue-deep)); font-weight: 600; font-size: .9rem; text-decoration: none; transition: background-color .3s var(--ease), color .3s var(--ease), transform .3s var(--ease-out); }
+.speaker-link:hover { background: var(--tone-ink, var(--blue-deep)); color: #fff; transform: translateX(2px); }
+.speaker-members a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.speaker-members a:hover { text-decoration-thickness: 2px; }
