@@ -25,6 +25,23 @@ export const course = {
   },
 };
 
+/**
+ * The people behind the site, shown on the About page.
+ * Leave `creator` as null to hide that card; fill it in to show it.
+ */
+export const people = {
+  lecturer: {
+    name: 'Madina Kalyayeva',
+    initials: 'MK',
+    photo: null,
+    role: 'Lecturer, Digital Platforms Test Drive · ESSEC Business School Asia-Pacific',
+    bio: 'An award-winning marketing and communications professional with over 15 years of international experience across advertising, PR, publishing, luxury, hospitality and aviation, built across the UK, the Middle East and Singapore. Madina is Managing Director and Partner of Tilt Creative Agency, sits on the board of RSVP PR & Lifestyle Communication Agency, and has been recognised as one of Asia’s Top 100 Business Leaders and one of Singapore Business Review’s Top 10 Hottest Ad Executives and Marketers Under 40. She joined ESSEC as a lecturer in 2024 and is an ESSEC Executive MBA graduate.',
+    tags: ['15+ years in marketing', 'UK · Middle East · Singapore', 'Effie Award winning agency', 'IAS Upstart of the Year'],
+    link: null,
+  },
+  creator: null,
+};
+
 export const sessions = [
   /* ───────────────────────── #1 LaunchLab ───────────────────────── */
   {

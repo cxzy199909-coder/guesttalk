@@ -1,5 +1,26 @@
 import { esc } from '../lib/dom.js';
-import { course, sessions } from '../data/sessions.js';
+import { course, sessions, people } from '../data/sessions.js';
+import { initials } from '../lib/dom.js';
+
+
+function personCard(p, label, i) {
+  if (!p) return '';
+  const avatar = p.photo
+    ? `<span class="avatar avatar-photo"><img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy"></span>`
+    : `<span class="avatar" aria-hidden="true">${esc(p.initials || initials(p.name))}</span>`;
+  return `
+    <article class="person-card" data-reveal style="--i:${i}">
+      ${avatar}
+      <div>
+        <p class="eyebrow">${esc(label)}</p>
+        <h3 class="person-name">${esc(p.name)}</h3>
+        <p class="person-role">${esc(p.role)}</p>
+        <p class="person-bio">${esc(p.bio)}</p>
+        ${p.tags?.length ? `<ul class="tag-list">${p.tags.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
+        ${p.link ? `<a class="link-arrow person-link" href="${esc(p.link)}" target="_blank" rel="noopener">LinkedIn →</a>` : ''}
+      </div>
+    </article>`;
+}
 
 export function renderAbout(app) {
   app.innerHTML = `
@@ -7,6 +28,14 @@ export function renderAbout(app) {
       <p class="eyebrow">About</p>
       <h1>About the speaker programme</h1>
       <p class="lead">${esc(course.name)} is part of the ${esc(course.programme)} curriculum at ${esc(course.school)}. It pairs lectures with sessions led by the people who use these platforms every day.</p>
+    </section>
+
+    <section class="container section-tight people">
+      <div class="section-head" data-reveal><div><p class="eyebrow">The people behind it</p><h2>Who made this happen</h2></div></div>
+      <div class="people-grid">
+        ${personCard(people.lecturer, 'Course lecturer', 0)}
+        ${personCard(people.creator, 'Built by', 1)}
+      </div>
     </section>
 
     <section class="container about-grid">

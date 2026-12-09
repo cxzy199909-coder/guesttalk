@@ -815,3 +815,14 @@ body[data-theme="white"] .site-footer { background: var(--blue-mist); }
 /* Detail pages: hover turns boxes the main pale blue (not grey) */
 .session-page { --grey-row: var(--blue-hero); }
 .session-page[class*="tone-"] .pager-link:hover { background: var(--blue-hero); }
+
+/* About: people cards */
+.people { padding-top: 40px; }
+.people-grid { display: grid; gap: 16px; }
+@media (min-width: 900px) { .people-grid:has(.person-card + .person-card) { grid-template-columns: 1fr 1fr; } }
+.person-card { display: grid; gap: 18px; align-items: start; background: var(--blue-hero); border-radius: var(--r-xl); padding: clamp(22px, 4vw, 36px); }
+@media (min-width: 600px) { .person-card { grid-template-columns: auto 1fr; gap: 26px; } }
+.person-name { font-size: clamp(1.5rem, 3.6vw, 2rem); font-weight: 800; }
+.person-role { color: var(--blue-deep); font-weight: 600; margin-top: 6px; }
+.person-bio { color: var(--ink-soft); margin-top: 12px; max-width: 70ch; }
+.person-link { display: inline-block; margin-top: 14px; }
