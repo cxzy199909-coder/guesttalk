@@ -3,13 +3,13 @@ import { course, sessions, people } from '../data/sessions.js';
 import { initials } from '../lib/dom.js';
 
 
-function personCard(p, label, i) {
+function personCard(p, label, i, id) {
   if (!p) return '';
   const avatar = p.photo
     ? `<span class="avatar avatar-photo"><img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy"></span>`
     : `<span class="avatar" aria-hidden="true">${esc(p.initials || initials(p.name))}</span>`;
   return `
-    <article class="person-card" data-reveal style="--i:${i}">
+    <article class="person-card" id="${id}" data-reveal style="--i:${i}">
       ${avatar}
       <div>
         <p class="eyebrow">${esc(label)}</p>
@@ -22,9 +22,9 @@ function personCard(p, label, i) {
     </article>`;
 }
 
-export function renderAbout(app) {
+export function renderAbout(app, { section } = {}) {
   app.innerHTML = `
-    <section class="container page-head" data-reveal>
+    <section class="container page-head" id="programme" data-reveal>
       <p class="eyebrow">About</p>
       <h1>About the speaker programme</h1>
       <p class="lead">${esc(course.name)} is part of the ${esc(course.programme)} curriculum at ${esc(course.school)}. It pairs lectures with sessions led by the people who use these platforms every day.</p>
@@ -33,8 +33,8 @@ export function renderAbout(app) {
     <section class="container section-tight people">
       <div class="section-head" data-reveal><div><p class="eyebrow">The people behind it</p><h2>Who made this happen</h2></div></div>
       <div class="people-grid">
-        ${personCard(people.lecturer, 'Course lecturer', 0)}
-        ${personCard(people.creator, 'Built by', 1)}
+        ${personCard(people.lecturer, 'Course lecturer', 0, 'lecturer')}
+        ${personCard(people.creator, 'Built by', 1, 'creator')}
       </div>
     </section>
 
@@ -63,12 +63,12 @@ export function renderAbout(app) {
         </ul>
       </div>
 
-      <div class="about-card about-wide about-tint" data-reveal style="--i:3">
+      <div class="about-card about-wide about-tint" id="site" data-reveal style="--i:3">
         <h2>Why this website exists</h2>
         <p>At the end of the vibe-coding session, LaunchLab set the class a challenge: <em>“Create a website that will contain a tab from each guest speaker session this semester. Each tab can be an interactive game to consolidate what you learned in that session.”</em></p>
         <p>This site is that answer. Every game runs in your browser, there’s no sign-up, and your best scores are remembered on this device only.</p>
       </div>
     </section>`;
 
-  return { title: 'About · GuestTalk', tab: null, nav: 'about', theme: 'tint' };
+  return { title: 'About · GuestTalk', tab: null, nav: 'about', theme: 'tint', section, scrollTo: section && section !== 'programme' ? section : null };
 }

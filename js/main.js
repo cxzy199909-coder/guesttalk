@@ -8,18 +8,18 @@ import { renderSessions } from './pages/sessions.js';
 import { renderSession } from './pages/session.js';
 import { renderAbout } from './pages/about.js';
 import { renderNotFound } from './pages/notFound.js';
-import { renderTabs, setNavActive } from './components/tabs.js';
+import { renderNav } from './components/nav.js';
 import { revealOnScroll } from './lib/motion.js';
 
 const routes = [
   { pattern: /^\/?$/, render: renderHome },
   { pattern: /^\/sessions\/?$/, render: renderSessions },
   { pattern: /^\/session\/([\w-]+)\/?$/, render: (app, m) => renderSession(app, { id: m[1] }) },
-  { pattern: /^\/about\/?$/, render: renderAbout },
+  { pattern: /^\/about(?:\/([\w-]+))?\/?$/, render: (app, m) => renderAbout(app, { section: m[1] }) },
 ];
 
 const app = document.getElementById('app');
-const tabbar = document.getElementById('tabbar');
+const topNav = document.getElementById('top-nav');
 const header = document.querySelector('.site-header');
 const progress = document.querySelector('.scroll-progress span');
 
@@ -34,8 +34,11 @@ function route() {
 
   document.title = meta.title;
   document.body.dataset.theme = meta.theme;
-  renderTabs(tabbar, meta.tab);
-  setNavActive(meta.nav);
+  renderNav(topNav, {
+    active: meta.nav || (meta.tab ? 'sessions' : null),
+    sessionId: meta.tab,
+    aboutSection: meta.section,
+  });
   window.scrollTo(0, 0);
   app.focus({ preventScroll: true });
 
@@ -45,6 +48,14 @@ function route() {
   app.classList.add('page-enter');
   revealOnScroll(app);
   onScroll();
+  if (meta.scrollTo) {
+    const target = document.getElementById(meta.scrollTo);
+    if (target) {
+      target.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-in'));
+      target.classList.add('is-in');
+      requestAnimationFrame(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    }
+  }
 }
 
 function onScroll() {

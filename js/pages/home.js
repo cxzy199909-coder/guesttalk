@@ -1,5 +1,5 @@
 import { esc } from '../lib/dom.js';
-import { sessions, upcoming, course } from '../data/sessions.js';
+import { sessions, upcoming, course, people } from '../data/sessions.js';
 import { sessionRow } from '../components/sessionRow.js';
 import { splitWords, countUp, scrollParallax } from '../lib/motion.js';
 
@@ -75,13 +75,27 @@ export function renderHome(app) {
       ${upcoming.length ? `<p class="list-note" data-reveal>+ ${upcoming.length} more guests announced in the syllabus. <a href="#/sessions">See what’s coming</a>.</p>` : ''}
     </section>
 
+    ${people.lecturer || people.creator ? `
+    <section class="container section">
+      <div class="behind" data-reveal>
+        <p class="eyebrow">Behind GuestTalk</p>
+        <div class="behind-people">
+          ${[[people.lecturer, 'Course lecturer'], [people.creator, 'Built by']].filter(([p]) => p).map(([p, label]) => `
+            <div class="behind-person">
+              ${p.photo ? `<span class="behind-avatar"><img src="${esc(p.photo)}" alt="" loading="lazy"></span>` : `<span class="behind-avatar">${esc(p.initials || '')}</span>`}
+              <span class="behind-text"><span class="behind-label">${esc(label)}</span><strong>${esc(p.name)}</strong><span>${esc(p.short || '')}</span></span>
+            </div>`).join('')}
+        </div>
+      </div>
+    </section>` : ''}
+
     <section class="container section">
       <div class="section-head" data-reveal><div><p class="eyebrow">How it works</p><h2>Three minutes per session</h2></div></div>
       <ol class="steps">
         <li class="flip-card" data-reveal data-flip style="--i:0" tabindex="0">
           <div class="flip-inner">
-            <div class="flip-face flip-front"><span class="step-num">1</span><h3>Pick a tab</h3><p>Each guest session has its own tab at the top of the page.</p></div>
-            <div class="flip-face flip-back" aria-hidden="true"><span class="flip-kicker">Tip 1</span><p>On a phone, swipe the tab bar sideways. Each row on the home page shows how many games you have finished.</p></div>
+            <div class="flip-face flip-front"><span class="step-num">1</span><h3>Pick a session</h3><p>Open All sessions at the top right and choose a guest.</p></div>
+            <div class="flip-face flip-back" aria-hidden="true"><span class="flip-kicker">Tip 1</span><p>Each row on the home page shows how many games you have finished, so you always know where you left off.</p></div>
           </div>
         </li>
         <li class="flip-card" data-reveal data-flip style="--i:1" tabindex="0">

@@ -11,7 +11,7 @@ Each guest session has its own tab with a recap, key takeaways, highlights, a qu
 
 ```
 guesttalk/
-├── index.html                 # Shell: header, Home/About pills, tab bar, <main id="app">, footer
+├── index.html                 # Shell: header, top nav, <main id="app">, footer
 ├── css/
 │   └── styles.css             # All styles (design tokens at the top)
 └── js/
@@ -71,7 +71,7 @@ Open `js/data/sessions.js`, copy one session object and edit it:
 }
 ```
 
-The tab bar, home page, session list and game rounds update automatically. Remove the guest from `upcoming` once their session has happened.
+The navigation menu, home page, session list and game rounds update automatically. Remove the guest from `upcoming` once their session has happened.
 
 ## Add a new game type
 
