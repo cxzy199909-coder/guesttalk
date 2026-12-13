@@ -37,6 +37,7 @@ guesttalk/
     │   └── shared.js          # Result screen, progress bar, confetti
     └── lib/
         ├── dom.js             # escape, shuffle, initials
+        ├── search.js          # Search index built from the data file + ranking
         ├── motion.js          # scroll reveals, headline word reveal, count-ups, parallax
         └── progress.js        # Best scores in localStorage
 ```

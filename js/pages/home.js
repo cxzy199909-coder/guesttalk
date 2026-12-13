@@ -1,6 +1,7 @@
 import { esc } from '../lib/dom.js';
 import { sessions, upcoming, course, people } from '../data/sessions.js';
 import { sessionRow } from '../components/sessionRow.js';
+import { searchBoxHTML, mountSearch } from '../components/searchBox.js';
 import { splitWords, countUp, scrollParallax } from '../lib/motion.js';
 
 export function renderHome(app) {
@@ -34,7 +35,8 @@ export function renderHome(app) {
             <p class="hero-eyebrow hero-in" style="--d:0"><span class="dot" aria-hidden="true"></span>This semester</p>
             <h1 class="hero-title">Learn from people who’ve <em>been there.</em></h1>
             <p class="hero-lead hero-in" style="--d:6">Guest sessions throughout the semester, one place to catch up on what they shared.</p>
-            <div class="hero-cta hero-in" style="--d:7">
+            <div class="hero-search hero-in" style="--d:7">${searchBoxHTML()}</div>
+            <div class="hero-cta hero-in" style="--d:8">
               <a class="btn btn-primary btn-lg" href="#/session/${esc(latest.id)}">Explore the latest session <span class="btn-arrow" aria-hidden="true">→</span></a>
               <a class="btn btn-soft btn-lg" href="#/sessions">All sessions</a>
             </div>
@@ -118,6 +120,7 @@ export function renderHome(app) {
     card.addEventListener('click', () => { if (!matchMedia('(any-hover: hover)').matches) flip(); });
     card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); } });
   });
+  mountSearch(app);
   splitWords(app.querySelector('.hero-title'));
   scrollParallax(app.querySelector('.hero-photo img'), 0.18);
   setTimeout(() => app.querySelectorAll('.hero [data-count]').forEach(countUp), 1300);

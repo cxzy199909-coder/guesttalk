@@ -14,7 +14,7 @@ import { revealOnScroll } from './lib/motion.js';
 const routes = [
   { pattern: /^\/?$/, render: renderHome },
   { pattern: /^\/sessions\/?$/, render: renderSessions },
-  { pattern: /^\/session\/([\w-]+)\/?$/, render: (app, m) => renderSession(app, { id: m[1] }) },
+  { pattern: /^\/session\/([\w-]+)(?:\/([\w-]+))?\/?$/, render: (app, m) => renderSession(app, { id: m[1], section: m[2] }) },
   { pattern: /^\/about(?:\/([\w-]+))?\/?$/, render: (app, m) => renderAbout(app, { section: m[1] }) },
 ];
 
