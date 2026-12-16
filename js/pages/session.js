@@ -26,6 +26,17 @@ export function renderSession(app, { id, section }) {
 
       ${speakerCard(session, index)}
 
+      ${session.pending ? `
+      <section class="block pending-block" data-reveal>
+        <div class="pending-card">
+          <span class="pending-icon" aria-hidden="true">📝</span>
+          <div>
+            <h2>Recap and games coming soon</h2>
+            <p>The session recap, key takeaways and learning games for this talk are still being put together. Check back soon, and in the meantime, say hi to ${esc(session.speaker.name)} on LinkedIn.</p>
+          </div>
+        </div>
+      </section>
+      ` : `
       <section class="block" id="recap">
         <h2 class="block-title" data-reveal><span class="block-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>Session recap</h2>
         <div class="recap">${session.recap.map((p, i) => `<p data-reveal style="--i:${i}">${esc(p)}</p>`).join('')}</div>
@@ -65,13 +76,14 @@ export function renderSession(app, { id, section }) {
         </div>
       </section>
 
+      `}
       <nav class="pager" aria-label="Other sessions" data-reveal>
         ${prev ? `<a class="pager-link" href="#/session/${esc(prev.id)}"><span>← Previous</span><strong>#${index} ${esc(prev.tabLabel)}</strong></a>` : '<span></span>'}
         ${next ? `<a class="pager-link is-next" href="#/session/${esc(next.id)}"><span>Next →</span><strong>#${index + 2} ${esc(next.tabLabel)}</strong></a>` : `<a class="pager-link is-next" href="#/sessions"><span>Done here →</span><strong>All sessions</strong></a>`}
       </nav>
     </article>`;
 
-  setupGames(app, session);
+  if (!session.pending) setupGames(app, session);
 
   return { title: `#${index + 1} ${session.tabLabel} · GuestTalk`, tab: session.id, nav: null, theme: 'white', scrollTo: section || null };
 }

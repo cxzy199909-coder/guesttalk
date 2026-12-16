@@ -942,3 +942,9 @@ html { scroll-padding-top: 90px; }
   .search-go { display: none; }
 }
 @media (max-width: 560px) { .search-body { width: 100%; } .search-type { align-self: flex-start; } }
+
+/* Session without notes yet */
+.pending-card { display: flex; gap: 18px; align-items: flex-start; padding: clamp(22px, 4vw, 34px); border-radius: var(--r-xl); border: 2px dashed var(--tone-line, var(--blue-line)); background: var(--tone-soft, var(--blue-mist)); }
+.pending-icon { font-size: 1.8rem; line-height: 1; }
+.pending-card h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); }
+.pending-card p { color: var(--ink-soft); margin-top: 8px; max-width: 60ch; }

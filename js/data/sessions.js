@@ -434,6 +434,33 @@ export const sessions = [
       },
     ],
   },
+  /* ───────────────────────── #5 TikTok ───────────────────────── */
+  {
+    id: 'tiktok-global-accounts',
+    tabLabel: 'TikTok',
+    date: 'Date TBC',
+    courseSession: 'Guest session',
+    title: 'TikTok Global Business Solutions',
+    subtitle: 'Recap coming soon',
+    pending: true, // set to false (and fill in recap, takeaways, highlights, quote, games) once notes are in
+    speaker: {
+      name: 'Yinren Peh',
+      initials: 'YP',
+      photo: 'images/speakers/yinren-peh.jpg',
+      link: 'https://www.linkedin.com/in/yinren-peh',
+      role: 'Head of Global Accounts, APAC & METAP · TikTok Global Business Solutions',
+      shortBio:
+        'Sales, marketing and media leader with 15 years across global, regional and local roles, now leading TikTok’s relationships with some of the world’s biggest advertisers across Asia Pacific and METAP.',
+      bio:
+        'Yinren Peh leads Global Accounts for Asia Pacific and METAP at TikTok Global Business Solutions, where the team builds strategic partnerships with the world’s biggest advertisers and brands. He is a sales, marketing and media leader with 15 years of experience in global, regional and local roles, with a track record of building teams and strategies for outsized revenue growth. He is passionate about brand, business and capability innovation at speed and scale, and about the art and science of data-driven leadership. He is a graduate of Nanyang Technological University.',
+      tags: ['TikTok', 'Global accounts', 'Brand partnerships', 'APAC & METAP', 'Data-driven leadership'],
+    },
+    recap: [],
+    takeaways: [],
+    highlights: [],
+    quote: null,
+    games: [],
+  },
 ];
 
 /** Guests named in the syllabus whose sessions are still to come. */

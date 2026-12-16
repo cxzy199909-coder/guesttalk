@@ -20,17 +20,17 @@ function buildIndex() {
       type: 'Session', tone: i, href: base,
       title: `#${i + 1} ${s.title}`, sub: `${who} · ${s.date}`,
       keys: [who, sp.role, s.tabLabel, s.subtitle, ...(sp.tags || [])].join(' '),
-      body: [sp.bio, ...s.recap, s.quote?.text].join(' '),
+      body: [sp.bio, ...(s.recap || []), s.quote?.text].join(' '),
     });
-    s.takeaways.forEach((t) => add({
+    (s.takeaways || []).forEach((t) => add({
       type: 'Takeaway', tone: i, href: `${base}/takeaways`,
       title: t.title, sub: `#${i + 1} ${s.tabLabel}`, keys: s.tabLabel, body: t.text,
     }));
-    s.highlights.forEach((h) => add({
+    (s.highlights || []).forEach((h) => add({
       type: 'Highlight', tone: i, href: `${base}/highlights`,
       title: `${h.value} ${h.label}`, sub: `#${i + 1} ${s.tabLabel}`, keys: s.tabLabel, body: '',
     }));
-    s.games.forEach((g) => add({
+    (s.games || []).forEach((g) => add({
       type: 'Game', tone: i, href: `${base}/play`,
       title: g.title, sub: `#${i + 1} ${s.tabLabel} · ${g.blurb}`,
       keys: `game play ${g.type} ${s.tabLabel}`,
