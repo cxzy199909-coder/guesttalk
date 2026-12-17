@@ -438,11 +438,15 @@ export const sessions = [
   {
     id: 'tiktok-global-accounts',
     tabLabel: 'TikTok',
-    date: 'Date TBC',
+    date: 'Dec 2026',
     courseSession: 'Guest session',
-    title: 'TikTok Global Business Solutions',
-    subtitle: 'Recap coming soon',
-    pending: true, // set to false (and fill in recap, takeaways, highlights, quote, games) once notes are in
+    title: 'The Loop That Never Closes',
+    subtitle: 'Attention, emotion and the infinite loop on TikTok',
+    source: {
+      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
+      label: 'Akshith Vinukonda, advisorgeo.com',
+      url: 'https://www.advisorgeo.com/guest-speakers/tiktok-yinren-peh-infinite-loop.html',
+    },
     speaker: {
       name: 'Yinren Peh',
       initials: 'YP',
@@ -455,17 +459,260 @@ export const sessions = [
         'Yinren Peh leads Global Accounts for Asia Pacific and METAP at TikTok Global Business Solutions, where the team builds strategic partnerships with the world’s biggest advertisers and brands. He is a sales, marketing and media leader with 15 years of experience in global, regional and local roles, with a track record of building teams and strategies for outsized revenue growth. He is passionate about brand, business and capability innovation at speed and scale, and about the art and science of data-driven leadership. He is a graduate of Nanyang Technological University.',
       tags: ['TikTok', 'Global accounts', 'Brand partnerships', 'APAC & METAP', 'Data-driven leadership'],
     },
-    recap: [],
-    takeaways: [],
+    recap: [
+      'Yinren started with attention: it keeps shrinking, and on TikTok the thumb decides before the brain does. Relatable, creator-led content beats polished ads, and brands that pour budget into short-term, bottom-of-funnel sales neglect the emotional connection that makes every later sale cheaper.',
+      'His big idea was to stop thinking in funnels and start thinking in loops. Discovery leads to consideration, purchase and review, and then participation, which becomes someone else’s discovery. TikTok’s research calls this the “infinite loop”. Brands feed it with many fast ideas, let creators speak for them and join the conversation, turning a creative flywheel of Create, Creators, Community and Learn. Loop after loop, “magic moments” happen when a brand and its community connect and a product moves into real life.',
+    ],
+    takeaways: [
+      { title: 'Win the thumb first', text: 'Attention is shrinking and the scroll decides in a split second. Content has to earn the next second before it can say anything at all.' },
+      { title: 'Relatable beats polished', text: 'Creator-led, authentic content outperforms glossy ads. Let creators speak for the brand instead of talking at people.' },
+      { title: 'Don’t starve the emotion', text: 'Brands overspend on short-term, bottom-of-funnel sales. Emotional connection is what makes later sales cheaper, so it needs budget too.' },
+      { title: 'Daily beats monthly', text: 'Daily active users (DAU) matter more than monthly active users (MAU): a habit people come back to every day is where the loop keeps spinning.' },
+      { title: 'The funnel is really a loop', text: 'Discovery → consideration → purchase → review → participation, and that participation becomes someone else’s discovery. TikTok calls it the infinite loop (think #TikTokMadeMeBuyIt and #BookTok).' },
+      { title: 'Turn the creative flywheel', text: 'Create, Creators, Community, Learn. Feed the loop with many fast ideas, learn from what lands, and repeat until “magic moments” happen.' },
+    ],
+    highlights: [
+      { value: '5', label: 'stages in the infinite loop, from discovery to participation' },
+      { value: '4', label: 'steps in the creative flywheel: Create, Creators, Community, Learn' },
+      { value: 'DAU', label: 'over MAU: daily habits matter more than monthly reach' },
+    ],
+    quote: {
+      text: 'The funnel is really a loop: today’s participation is tomorrow’s discovery.',
+      by: 'Key idea from Yinren Peh’s talk',
+      paraphrase: true,
+    },
+    games: [
+      {
+        id: 'feed-the-loop',
+        type: 'sequence',
+        title: 'Feed the Loop',
+        blurb: 'Put the stages of TikTok’s infinite loop in order.',
+        items: [
+          'Discovery: someone stumbles on the product in their feed',
+          'Consideration: they watch more, read comments, compare',
+          'Purchase: they buy, often right inside the app',
+          'Review: they share what they think',
+          'Participation: their post becomes someone else’s discovery',
+        ],
+      },
+      {
+        id: 'creative-flywheel',
+        type: 'sequence',
+        title: 'Creative Flywheel',
+        blurb: 'Spin the flywheel in the right order.',
+        items: [
+          'Create: put out many fast ideas',
+          'Creators: let creators tell the story in their own voice',
+          'Community: join the conversation people start',
+          'Learn: keep what lands, drop what doesn’t, go again',
+        ],
+      },
+      {
+        id: 'loop-or-funnel',
+        type: 'quiz',
+        title: 'Loop or Funnel?',
+        blurb: 'Check the big ideas from the TikTok session.',
+        questions: [
+          { q: 'Which metric did Yinren say matters more?', options: ['Monthly active users (MAU)', 'Daily active users (DAU)', 'Total downloads', 'Follower count'], answer: 1, explain: 'DAU over MAU: a daily habit keeps the loop spinning.' },
+          { q: 'What tends to outperform polished brand ads on TikTok?', options: ['Longer TV spots', 'Relatable, creator-led content', 'Bigger logos', 'More discount codes'], answer: 1, explain: 'Authentic creator content wins the thumb.' },
+          { q: 'What do brands lose when they overspend on bottom-of-funnel sales?', options: ['Nothing, sales are all that matter', 'The emotional connection that makes later sales cheaper', 'Their TikTok account', 'Access to TikTok Shop'], answer: 1, explain: 'Short-term pushes starve the emotion that pays off later.' },
+          { q: 'In the infinite loop, what becomes someone else’s discovery?', options: ['The purchase', 'The ad budget', 'Participation: people posting about it', 'The product page'], answer: 2, explain: 'Reviews and posts feed the next person’s feed.' },
+          { q: 'What are “magic moments”?', options: ['Paid placements', 'When a brand and its community connect and a product moves into real life', 'TikTok’s ad auction', 'Viral dances only'], answer: 1, explain: 'They come from running the loop again and again.' },
+          { q: 'Which is the creative flywheel?', options: ['Plan, Buy, Report', 'Create, Creators, Community, Learn', 'Awareness, Interest, Desire, Action', 'Post, Boost, Repeat'], answer: 1, explain: 'Create → Creators → Community → Learn, then round again.' },
+        ],
+      },
+    ],
+  },
+
+  /* ───────────────────────── #6 M+C Saatchi Performance ───────────────────────── */
+  {
+    id: 'mc-saatchi-sea-of-sameness',
+    tabLabel: 'M+C Saatchi',
+    date: 'Dec 2026',
+    courseSession: 'Guest session',
+    title: 'Everyone Has the Same Machine',
+    subtitle: 'Standing out when AI makes everyone sound alike',
+    source: {
+      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
+      label: 'Akshith Vinukonda, advisorgeo.com',
+      url: 'https://www.advisorgeo.com/guest-speakers/mc-saatchi-performance-ai-sea-of-sameness.html',
+    },
+    speaker: {
+      name: 'M+C Saatchi Performance',
+      members: ['Melissa Yik', 'Shiva Grover'],
+      role: 'Country Director, Singapore & Strategy · M+C Saatchi Performance',
+      shortBio:
+        'Melissa Yik (Country Director, Singapore) and Shiva Grover (Strategy) from the M&C Saatchi group’s global digital media agency, running paid social, search, app and influencer growth.',
+      bio:
+        'Melissa Yik is Country Director, Singapore, and Shiva Grover works in Strategy at M+C Saatchi Performance, the global digital media agency of the M&C Saatchi group, which runs paid social, search, app and influencer growth for brands. Their talk looked at what happens to marketing when every brand has the same AI tools, and how to stay distinct.',
+      tags: ['AI & creativity', 'Paid social', 'Meta Advantage+', 'Influencers', 'Creative strategy'],
+    },
+    recap: [
+      'Melissa and Shiva started with a warning: give everyone the same AI and the same prompt, and you get the same answer. Brands drift together into what they called “the sea of sameness”, and standing out becomes rare.',
+      'At the same time, platform AI such as Meta Advantage+ and Advantage+ audience now does much of the targeting. So the creative itself becomes the lever: distinct ideas find distinct audiences, a running ad finds runners and a parenting ad finds parents. AI should be a multiplier, not a photocopier, and that depends on human inputs like customer insight, first-party data and brand codes. In influencer work, AI can help find, brief and scale creators, while the creators bring the human spark and the trust.',
+    ],
+    takeaways: [
+      { title: 'Beware the sea of sameness', text: 'Same tools plus same prompts equals same output. When every brand uses AI the same way, they all start to look and sound alike.' },
+      { title: 'Creativity is the new targeting', text: 'Platform AI (Meta Advantage+ and Advantage+ audience) handles more of the targeting, so the creative now decides who an ad reaches.' },
+      { title: 'Diversify the creative', text: 'Distinct creative ideas reach different audiences. One ad can’t speak to everyone; several genuinely different ones can.' },
+      { title: 'Multiplier, not photocopier', text: 'AI multiplies what you give it. Without human inputs it just copies the average. Garbage in, sameness out.' },
+      { title: 'Feed it human inputs', text: 'Customer insight, first-party data and brand codes are what make AI output distinctly yours.' },
+      { title: 'AI scales creators, creators bring trust', text: 'Use AI to find, brief and scale influencers, and let creators supply the human spark that audiences believe.' },
+    ],
     highlights: [],
-    quote: null,
-    games: [],
+    quote: {
+      text: 'Creativity is the new targeting.',
+      by: 'Key idea from M+C Saatchi Performance’s talk',
+      paraphrase: true,
+    },
+    games: [
+      {
+        id: 'multiplier-or-photocopier',
+        type: 'sort',
+        title: 'Multiplier or Photocopier?',
+        blurb: 'Does each move make AI multiply your brand, or copy everyone else?',
+        cardLabel: 'What does this make AI?',
+        buckets: [
+          { id: 'multi', label: 'Multiplier', emoji: '✨' },
+          { id: 'copy', label: 'Photocopier', emoji: '📠' },
+        ],
+        items: [
+          { text: 'Typing the same generic prompt as every competitor', bucket: 'copy', explain: 'Same prompt, same answer: straight into the sea of sameness.' },
+          { text: 'Feeding in real customer insight', bucket: 'multi', explain: 'Human insight is what AI can’t invent for you.' },
+          { text: 'Using your own first-party data', bucket: 'multi', explain: 'Your data is yours alone, so the output is too.' },
+          { text: 'Building on distinctive brand codes', bucket: 'multi', explain: 'Brand codes keep AI output recognisably yours.' },
+          { text: 'Accepting the first AI tagline as-is', bucket: 'copy', explain: 'The default answer is the average answer.' },
+          { text: 'Copying the ads competitors are running', bucket: 'copy', explain: 'That’s photocopying with extra steps.' },
+          { text: 'Making several genuinely different creative ideas', bucket: 'multi', explain: 'Creative diversification reaches different audiences.' },
+        ],
+      },
+      {
+        id: 'sameness-lingo',
+        type: 'match',
+        title: 'Sameness Lingo',
+        blurb: 'Match each idea from the talk to what it means.',
+        pairs: [
+          { term: 'Sea of sameness', def: 'What happens when every brand uses the same AI with the same prompts and ends up looking alike.' },
+          { term: 'Creativity is the new targeting', def: 'Platform AI handles the targeting, so the creative itself decides who an ad reaches.' },
+          { term: 'Creative diversification', def: 'Running distinct creative ideas so each one finds a different audience.' },
+          { term: 'Multiplier, not photocopier', def: 'Using AI to amplify human inputs instead of copying the average.' },
+          { term: 'Advantage+', def: 'Meta’s AI that now does much of the audience targeting automatically.' },
+          { term: 'Human spark', def: 'What creators bring that AI can’t: personality and trust.' },
+        ],
+      },
+      {
+        id: 'stand-out-quiz',
+        type: 'quiz',
+        title: 'Stand Out',
+        blurb: 'Quick check on AI, creative and influencers.',
+        questions: [
+          { q: 'Why do brands drift into the “sea of sameness”?', options: ['They spend too little', 'Everyone uses the same AI with the same prompts', 'TikTok bans originality', 'Agencies all merged'], answer: 1, explain: 'Same inputs, same outputs.' },
+          { q: 'With Meta Advantage+ doing the targeting, what becomes the main lever?', options: ['Bid price', 'The creative', 'Posting time', 'Hashtags'], answer: 1, explain: 'Creativity is the new targeting.' },
+          { q: 'A running ad finds runners and a parenting ad finds parents. This shows…', options: ['Creative diversification', 'Retargeting', 'Keyword bidding', 'Brand safety'], answer: 0, explain: 'Distinct creative reaches distinct audiences.' },
+          { q: 'Which input helps AI act as a multiplier?', options: ['A competitor’s ad', 'The default prompt', 'Customer insight and first-party data', 'A longer budget sheet'], answer: 2, explain: 'Human inputs plus brand codes make output distinct.' },
+          { q: 'In influencer work, what’s AI best used for?', options: ['Replacing creators', 'Finding, briefing and scaling creators', 'Writing fake reviews', 'Nothing'], answer: 1, explain: 'AI scales the work; creators bring the spark and trust.' },
+        ],
+      },
+    ],
+  },
+
+  /* ───────────────────────── #7 Accor ───────────────────────── */
+  {
+    id: 'accor-brand-love',
+    tabLabel: 'Accor',
+    date: 'Dec 2026',
+    courseSession: 'Guest session',
+    title: 'You Can Sell the Building, Not the Feeling',
+    subtitle: 'Asset-light growth, full-funnel marketing and brand love at Accor',
+    source: {
+      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
+      label: 'Akshith Vinukonda, advisorgeo.com',
+      url: 'https://www.advisorgeo.com/guest-speakers/accor-sophia-brissot-brand-love-full-funnel.html',
+    },
+    speaker: {
+      name: 'Sophia Brissot',
+      initials: 'SB',
+      role: 'CFO Asia & SVP Transformation, MEA & Asia-Pacific · Accor',
+      shortBio:
+        'CFO Asia and SVP Transformation for Middle East, Africa and Asia-Pacific at Accor. Joined the group in 2019 to lead financing, treasury and credit management.',
+      bio:
+        'Sophia Brissot is CFO Asia and SVP Transformation for the Middle East, Africa and Asia-Pacific at Accor, the hospitality group behind brands from ibis to Pullman and Raffles. She joined Accor in 2019 to lead financing, treasury and credit management. Her talk connected the finance side of a hotel group with marketing: why Accor went asset-light, and why brand love matters more than ever when travellers plan through AI.',
+      tags: ['Hospitality', 'Asset-light model', 'Full-funnel marketing', 'AI & travel', 'Brand love'],
+    },
+    recap: [
+      'Sophia explained how Accor moved from owning hotels to an asset-light model. In 2018 it sold the majority of AccorInvest, which held its owned hotels, and kept what customers actually choose: the brands, the distribution and the service standards. Today Accor earns mostly fees from owners who pay it to manage or franchise their hotels; Raffles Singapore, for example, is owned by Katara Hospitality and managed by Accor.',
+      'If you don’t own the building, the brand is the business. With about 2 in 5 travellers now using AI to plan or book holidays (most heavily those aged 25 to 34), marketing has to work across the whole funnel with the right message for each stage. And brand love is built through many small moments during a stay, with the ALL loyalty programme as the place where those moments add up.',
+    ],
+    takeaways: [
+      { title: 'Asset-light: own the brand, not the bricks', text: 'Accor sold the majority of AccorInvest in 2018 and kept the brands, distribution and service standards. Owners hold the buildings; Accor runs the experience.' },
+      { title: 'Fees, not rooms', text: 'Accor now earns mostly management and franchise fees from hotel owners, so its value sits in how strong its brands are.' },
+      { title: 'Travellers ask AI first', text: 'About 2 in 5 travellers use AI to plan or book holidays, led by 25 to 34-year-olds. Brands have to show up in those answers.' },
+      { title: 'Market across the full funnel', text: 'Dream, Compare, Book, Stay & return: each stage needs a different message. Right person, right message, right moment.' },
+      { title: 'Brand love is built in small moments', text: 'It’s the many small touches during a stay, not one big campaign, that make guests love a brand.' },
+      { title: 'Loyalty is where love adds up', text: 'The ALL loyalty programme collects those moments and turns them into return stays.' },
+    ],
+    highlights: [
+      { value: '2 in 5', label: 'travellers use AI to plan or book holidays' },
+      { value: '25–34', label: 'year-olds are the heaviest AI travel planners' },
+      { value: '2018', label: 'the year Accor sold most of AccorInvest and went asset-light' },
+      { value: '4', label: 'funnel stages: Dream, Compare, Book, Stay & return' },
+    ],
+    quote: {
+      text: 'Right person, right message, right moment.',
+      by: 'Key idea from Sophia Brissot’s talk',
+      paraphrase: true,
+    },
+    games: [
+      {
+        id: 'dream-to-return',
+        type: 'sequence',
+        title: 'Dream to Return',
+        blurb: 'Put the stages of the travel funnel in order.',
+        items: [
+          'Dream: the traveller gets inspired (awareness)',
+          'Compare: they weigh up options, often with AI (consideration)',
+          'Book: they choose and pay (conversion)',
+          'Stay & return: small moments win their love and their next booking (loyalty)',
+        ],
+      },
+      {
+        id: 'owner-or-accor',
+        type: 'sort',
+        title: 'Owner or Accor?',
+        blurb: 'In the asset-light model, who does what?',
+        cardLabel: 'Whose job is this?',
+        buckets: [
+          { id: 'owner', label: 'Hotel owner', emoji: '🏢' },
+          { id: 'accor', label: 'Accor', emoji: '🛎️' },
+        ],
+        items: [
+          { text: 'Owns the building', bucket: 'owner', explain: 'Raffles Singapore, for example, is owned by Katara Hospitality.' },
+          { text: 'Keeps the brand and service standards', bucket: 'accor', explain: 'The brand is what Accor kept when it went asset-light.' },
+          { text: 'Pays fees to have the hotel managed or franchised', bucket: 'owner', explain: 'Owners pay Accor to run or brand their hotels.' },
+          { text: 'Earns management and franchise fees', bucket: 'accor', explain: 'Fees are now Accor’s main income.' },
+          { text: 'Runs distribution and the booking channels', bucket: 'accor', explain: 'Distribution stayed with Accor.' },
+          { text: 'Runs the ALL loyalty programme', bucket: 'accor', explain: 'ALL is where brand-love moments add up.' },
+        ],
+      },
+      {
+        id: 'brand-love-quiz',
+        type: 'quiz',
+        title: 'Brand Love Check',
+        blurb: 'Asset-light, AI travel and the full funnel.',
+        questions: [
+          { q: 'What does “asset-light” mean for Accor?', options: ['Owning more hotels', 'Keeping the brands and service, not the buildings', 'Selling all its brands', 'Only running hostels'], answer: 1, explain: 'Owners hold the buildings; Accor keeps brands, distribution and standards.' },
+          { q: 'Roughly how many travellers use AI to plan or book holidays?', options: ['1 in 20', '2 in 5', '9 in 10', 'Almost none'], answer: 1, explain: 'About 2 in 5, with 25 to 34-year-olds leading.' },
+          { q: 'Where does Accor now earn most of its money?', options: ['Room sales in hotels it owns', 'Fees from owners who pay it to manage or franchise', 'Selling buildings', 'Advertising'], answer: 1, explain: 'Management and franchise fees.' },
+          { q: 'How is brand love built, according to Sophia?', options: ['One big TV campaign', 'Many small moments during a stay', 'Lower prices only', 'Bigger lobbies'], answer: 1, explain: 'Small moments, collected through ALL.' },
+          { q: 'Which is the right order for the funnel?', options: ['Book, Dream, Stay, Compare', 'Dream, Compare, Book, Stay & return', 'Compare, Book, Dream, Stay', 'Stay, Book, Compare, Dream'], answer: 1, explain: 'Each stage needs its own message.' },
+        ],
+      },
+    ],
   },
 ];
 
 /** Guests named in the syllabus whose sessions are still to come. */
 export const upcoming = [
-  { name: 'M+C Saatchi Performance', topic: 'Agency talk on campaign optimisation', when: 'Date TBC' },
   { name: 'Media Publishers', topic: 'Industry insights on publishing & platforms', when: 'Date TBC' },
   { name: 'CPXI · Mujo AI', topic: 'Expert talk on AI for content & campaigns', when: 'Date TBC' },
 ];

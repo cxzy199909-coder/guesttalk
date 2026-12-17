@@ -40,6 +40,7 @@ export function renderSession(app, { id, section }) {
       <section class="block" id="recap">
         <h2 class="block-title" data-reveal><span class="block-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>Session recap</h2>
         <div class="recap">${session.recap.map((p, i) => `<p data-reveal style="--i:${i}">${esc(p)}</p>`).join('')}</div>
+        ${session.source ? `<p class="source-note" data-reveal><span aria-hidden="true">ℹ️</span> ${esc(session.source.note)} <a href="${esc(session.source.url)}" target="_blank" rel="noopener">${esc(session.source.label)} ↗</a></p>` : ''}
       </section>
 
       <section class="block" id="takeaways">
@@ -50,17 +51,20 @@ export function renderSession(app, { id, section }) {
         </ol>
       </section>
 
+      ${session.highlights?.length ? `
       <section class="block" id="highlights">
         <h2 class="block-title" data-reveal><span class="block-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 20V11M12 20V4M19 20v-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>Highlights</h2>
         <ul class="highlights">
           ${session.highlights.map((h, i) => `<li data-reveal style="--i:${i}"><strong data-count>${esc(h.value)}</strong><span>${esc(h.label)}</span></li>`).join('')}
         </ul>
       </section>
+      ` : ''}
 
-      <figure class="quote" data-reveal>
+      ${session.quote ? `
+      <figure class="quote ${session.quote.paraphrase ? 'is-paraphrase' : ''}" data-reveal>
         <blockquote>${esc(session.quote.text)}</blockquote>
         <figcaption>${esc(session.quote.by)}</figcaption>
-      </figure>
+      </figure>` : ''}
 
       <section class="block game-block" id="play" aria-labelledby="play-title">
         <div class="game-head" data-reveal>

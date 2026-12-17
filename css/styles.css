@@ -948,3 +948,10 @@ html { scroll-padding-top: 90px; }
 .pending-icon { font-size: 1.8rem; line-height: 1; }
 .pending-card h2 { font-size: clamp(1.3rem, 3vw, 1.6rem); }
 .pending-card p { color: var(--ink-soft); margin-top: 8px; max-width: 60ch; }
+
+/* Recaps compiled from someone else's notes */
+.source-note { margin-top: 18px; max-width: 72ch; padding: 12px 16px; border-radius: 14px; background: var(--tone-soft, var(--blue-mist)); border: 1px dashed var(--tone-line, var(--blue-line)); color: var(--ink-soft); font-size: .9rem; line-height: 1.5; }
+.source-note a { color: var(--tone-ink, var(--blue-deep)); font-weight: 600; }
+/* A key idea in our own words: no quotation marks */
+.quote.is-paraphrase blockquote::before, .quote.is-paraphrase blockquote::after { content: none; }
+.quote.is-paraphrase figcaption::before { content: '— '; }
