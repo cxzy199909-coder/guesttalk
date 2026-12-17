@@ -440,13 +440,9 @@ export const sessions = [
     tabLabel: 'TikTok',
     date: 'Dec 2026',
     courseSession: 'Guest session',
-    title: 'The Loop That Never Closes',
+    title: 'Attention, Creators and the Infinite Loop',
     subtitle: 'Attention, emotion and the infinite loop on TikTok',
-    source: {
-      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
-      label: 'Akshith Vinukonda, advisorgeo.com',
-      url: 'https://www.advisorgeo.com/guest-speakers/tiktok-yinren-peh-infinite-loop.html',
-    },
+    paraphrased: true,
     speaker: {
       name: 'Yinren Peh',
       initials: 'YP',
@@ -468,7 +464,7 @@ export const sessions = [
       { title: 'Relatable beats polished', text: 'Creator-led, authentic content outperforms glossy ads. Let creators speak for the brand instead of talking at people.' },
       { title: 'Don’t starve the emotion', text: 'Brands overspend on short-term, bottom-of-funnel sales. Emotional connection is what makes later sales cheaper, so it needs budget too.' },
       { title: 'Daily beats monthly', text: 'Daily active users (DAU) matter more than monthly active users (MAU): a habit people come back to every day is where the loop keeps spinning.' },
-      { title: 'The funnel is really a loop', text: 'Discovery → consideration → purchase → review → participation, and that participation becomes someone else’s discovery. TikTok calls it the infinite loop (think #TikTokMadeMeBuyIt and #BookTok).' },
+      { title: 'The funnel is really a loop', text: 'Discovery → consideration → purchase → review → participation, and that participation becomes someone else’s discovery. TikTok calls it the infinite loop.' },
       { title: 'Turn the creative flywheel', text: 'Create, Creators, Community, Learn. Feed the loop with many fast ideas, learn from what lands, and repeat until “magic moments” happen.' },
     ],
     highlights: [
@@ -478,7 +474,7 @@ export const sessions = [
     ],
     quote: {
       text: 'The funnel is really a loop: today’s participation is tomorrow’s discovery.',
-      by: 'Key idea from Yinren Peh’s talk',
+      by: 'Key idea from Yinren Peh’s talk (paraphrased)',
       paraphrase: true,
     },
     games: [
@@ -530,26 +526,23 @@ export const sessions = [
     tabLabel: 'M+C Saatchi',
     date: 'Dec 2026',
     courseSession: 'Guest session',
-    title: 'Everyone Has the Same Machine',
+    title: 'Creativity in the Age of AI',
     subtitle: 'Standing out when AI makes everyone sound alike',
-    source: {
-      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
-      label: 'Akshith Vinukonda, advisorgeo.com',
-      url: 'https://www.advisorgeo.com/guest-speakers/mc-saatchi-performance-ai-sea-of-sameness.html',
-    },
+    paraphrased: true,
     speaker: {
       name: 'M+C Saatchi Performance',
       members: ['Melissa Yik', 'Shiva Grover'],
       role: 'Country Director, Singapore & Strategy · M+C Saatchi Performance',
       shortBio:
-        'Melissa Yik (Country Director, Singapore) and Shiva Grover (Strategy) from the M&C Saatchi group’s global digital media agency, running paid social, search, app and influencer growth.',
+        'Melissa Yik, Country Director Singapore (with the agency since 2014, on brands like Grab, Zalora and Amazon Shopping), and strategist Shiva Grover, on staying distinct when everyone uses the same AI.',
       bio:
-        'Melissa Yik is Country Director, Singapore, and Shiva Grover works in Strategy at M+C Saatchi Performance, the global digital media agency of the M&C Saatchi group, which runs paid social, search, app and influencer growth for brands. Their talk looked at what happens to marketing when every brand has the same AI tools, and how to stay distinct.',
+        'Melissa Yik is Country Director, Singapore, at M+C Saatchi Performance. She joined the agency in 2014 and, as account director, drove digital performance for brands including Amazon Shopping, Beam Suntory, beIN SPORTS, Grab and Zalora, before being promoted in 2022 to lead the Singapore office, the agency’s regional hub. Shiva Grover works in Strategy on the Singapore team. M+C Saatchi Performance was founded in 2006 as a mobile-first marketing business and has grown into the M&C Saatchi group’s global digital media agency, blending performance marketing, data, AI and creative strategy for brands across Southeast Asia.',
+
       tags: ['AI & creativity', 'Paid social', 'Meta Advantage+', 'Influencers', 'Creative strategy'],
     },
     recap: [
       'Melissa and Shiva started with a warning: give everyone the same AI and the same prompt, and you get the same answer. Brands drift together into what they called “the sea of sameness”, and standing out becomes rare.',
-      'At the same time, platform AI such as Meta Advantage+ and Advantage+ audience now does much of the targeting. So the creative itself becomes the lever: distinct ideas find distinct audiences, a running ad finds runners and a parenting ad finds parents. AI should be a multiplier, not a photocopier, and that depends on human inputs like customer insight, first-party data and brand codes. In influencer work, AI can help find, brief and scale creators, while the creators bring the human spark and the trust.',
+      'At the same time, platform AI such as Meta Advantage+ and Advantage+ audience now does much of the targeting. So the creative itself becomes the lever: distinct creative ideas find distinct audiences. AI should be a multiplier, not a photocopier, and that depends on human inputs like customer insight, first-party data and brand codes. In influencer work, AI can help find, brief and scale creators, while the creators bring the human spark and the trust.',
     ],
     takeaways: [
       { title: 'Beware the sea of sameness', text: 'Same tools plus same prompts equals same output. When every brand uses AI the same way, they all start to look and sound alike.' },
@@ -562,7 +555,7 @@ export const sessions = [
     highlights: [],
     quote: {
       text: 'Creativity is the new targeting.',
-      by: 'Key idea from M+C Saatchi Performance’s talk',
+      by: 'Key idea from M+C Saatchi Performance’s talk (paraphrased)',
       paraphrase: true,
     },
     games: [
@@ -608,7 +601,7 @@ export const sessions = [
         questions: [
           { q: 'Why do brands drift into the “sea of sameness”?', options: ['They spend too little', 'Everyone uses the same AI with the same prompts', 'TikTok bans originality', 'Agencies all merged'], answer: 1, explain: 'Same inputs, same outputs.' },
           { q: 'With Meta Advantage+ doing the targeting, what becomes the main lever?', options: ['Bid price', 'The creative', 'Posting time', 'Hashtags'], answer: 1, explain: 'Creativity is the new targeting.' },
-          { q: 'A running ad finds runners and a parenting ad finds parents. This shows…', options: ['Creative diversification', 'Retargeting', 'Keyword bidding', 'Brand safety'], answer: 0, explain: 'Distinct creative reaches distinct audiences.' },
+          { q: 'Running several genuinely different creative ideas so each finds its own audience is called…', options: ['Creative diversification', 'Retargeting', 'Keyword bidding', 'Brand safety'], answer: 0, explain: 'Distinct creative reaches distinct audiences.' },
           { q: 'Which input helps AI act as a multiplier?', options: ['A competitor’s ad', 'The default prompt', 'Customer insight and first-party data', 'A longer budget sheet'], answer: 2, explain: 'Human inputs plus brand codes make output distinct.' },
           { q: 'In influencer work, what’s AI best used for?', options: ['Replacing creators', 'Finding, briefing and scaling creators', 'Writing fake reviews', 'Nothing'], answer: 1, explain: 'AI scales the work; creators bring the spark and trust.' },
         ],
@@ -622,13 +615,9 @@ export const sessions = [
     tabLabel: 'Accor',
     date: 'Dec 2026',
     courseSession: 'Guest session',
-    title: 'You Can Sell the Building, Not the Feeling',
+    title: 'Asset-Light Growth and Brand Love',
     subtitle: 'Asset-light growth, full-funnel marketing and brand love at Accor',
-    source: {
-      note: 'Notes for this session were compiled from a classmate’s public write-up, paraphrased from their class notes, and are still being checked against the slides.',
-      label: 'Akshith Vinukonda, advisorgeo.com',
-      url: 'https://www.advisorgeo.com/guest-speakers/accor-sophia-brissot-brand-love-full-funnel.html',
-    },
+    paraphrased: true,
     speaker: {
       name: 'Sophia Brissot',
       initials: 'SB',
@@ -636,7 +625,8 @@ export const sessions = [
       shortBio:
         'CFO Asia and SVP Transformation for Middle East, Africa and Asia-Pacific at Accor. Joined the group in 2019 to lead financing, treasury and credit management.',
       bio:
-        'Sophia Brissot is CFO Asia and SVP Transformation for the Middle East, Africa and Asia-Pacific at Accor, the hospitality group behind brands from ibis to Pullman and Raffles. She joined Accor in 2019 to lead financing, treasury and credit management. Her talk connected the finance side of a hotel group with marketing: why Accor went asset-light, and why brand love matters more than ever when travellers plan through AI.',
+        'Sophia Brissot holds a dual role at Accor: Chief Financial Officer for Asia, overseeing the financial strategy and performance of Accor’s operations in the region, and SVP Transformation for the Middle East, Africa and Asia-Pacific, leading change programmes that make the business more effective and future-ready. She joined Accor in 2019 to lead financing, treasury and credit management. Accor, the hospitality group behind brands from ibis to Pullman, Sofitel and Raffles, operates more than 5,600 properties in over 110 countries.',
+
       tags: ['Hospitality', 'Asset-light model', 'Full-funnel marketing', 'AI & travel', 'Brand love'],
     },
     recap: [
@@ -659,7 +649,7 @@ export const sessions = [
     ],
     quote: {
       text: 'Right person, right message, right moment.',
-      by: 'Key idea from Sophia Brissot’s talk',
+      by: 'Key idea from Sophia Brissot’s talk (paraphrased)',
       paraphrase: true,
     },
     games: [

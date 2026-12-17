@@ -40,7 +40,7 @@ export function renderSession(app, { id, section }) {
       <section class="block" id="recap">
         <h2 class="block-title" data-reveal><span class="block-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5zM20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>Session recap</h2>
         <div class="recap">${session.recap.map((p, i) => `<p data-reveal style="--i:${i}">${esc(p)}</p>`).join('')}</div>
-        ${session.source ? `<p class="source-note" data-reveal><span aria-hidden="true">ℹ️</span> ${esc(session.source.note)} <a href="${esc(session.source.url)}" target="_blank" rel="noopener">${esc(session.source.label)} ↗</a></p>` : ''}
+        ${session.paraphrased ? '<p class="source-note" data-reveal><span aria-hidden="true">ℹ️</span> This recap is paraphrased from notes taken during the talk, not word-for-word quotes.</p>' : ''}
       </section>
 
       <section class="block" id="takeaways">
